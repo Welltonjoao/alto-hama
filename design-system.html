@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="pt-AO">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Design System | Alto Hama Café — Okulia Kondjo</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Sora:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #111615;
+        --surface: #18201e;
+        --ink: #faf5ec;
+        --muted: #c8cfc9;
+        --accent: #e0a458;
+        --line: rgba(250, 245, 236, 0.14);
+        --serif: 'Cormorant Garamond', Georgia, serif;
+        --sans: 'Sora', system-ui, sans-serif;
+        --mono: 'JetBrains Mono', monospace;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.618; }
+      .wrap { width: min(100%, 1240px); margin: 0 auto; padding: 0 clamp(1.3rem, 4vw, 3.4rem); }
+      header { border-bottom: 1px solid var(--line); padding: 1rem 0; position: sticky; top: 0; background: var(--bg); z-index: 20; }
+      .head-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+      .head-title { font-size: 0.82rem; letter-spacing: 0.12em; }
+      .back-btn { padding: 0.55rem 1rem; border: 1px solid var(--line); color: var(--ink); text-decoration: none; font-size: 0.82rem; border-radius: 2px; }
+      .back-btn:hover { border-color: var(--accent); color: var(--accent); }
+      section { padding: 3.5rem 0; border-bottom: 1px solid var(--line); }
+      .eyebrow { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin: 0 0 0.7rem; }
+      h1 { font-family: var(--serif); font-size: clamp(2.4rem, 5vw, 4.1rem); font-weight: 500; margin: 0 0 1rem; line-height: 1.02; }
+      h2 { font-family: var(--serif); font-size: clamp(1.8rem, 3vw, 2.618rem); font-weight: 500; margin: 0 0 1.4rem; }
+      .swatches { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+      .swatches--spaced { margin-top: 2rem; }
+      .swatch { border: 1px solid var(--line); background: var(--surface); border-radius: 3px; overflow: hidden; }
+      .swatch-color { height: 112px; display: flex; align-items: flex-end; padding: 0.85rem; font-family: var(--serif); font-size: 1.42rem; }
+      .swatch-logo { height: 180px; display: flex; align-items: center; justify-content: center; padding: 0.85rem; }
+      .swatch-logo--paper { background: #141918; }
+      .swatch-logo--dark { background: #0d1211; }
+      .swatch-logo--sand { background: #ece4d3; }
+      .swatch-logo--white { background: #faf5ec; }
+      .logo-emblem { width: 136px; height: 136px; display: block; }
+      .logo-lockup { height: 146px; width: auto; display: block; }
+      .swatch-sweet { background: #111615; color: #e0a458; }
+      .swatch-brulle { background: #1b110b; color: #ea9a3e; }
+      .swatch-mocha { background: #0c1e1b; color: #e29d52; }
+      .swatch-abacate { background: #ece4d3; color: #1d5b43; }
+      .swatch-vermelhos { background: #230812; color: #ff5c82; }
+      .swatch-tropical { background: #f2e2bc; color: #9c5600; }
+      .swatch-meta { padding: 1rem; font-size: 0.82rem; }
+      .swatch-code { color: var(--muted); }
+      .swatch-desc { color: var(--muted); margin: 0.45rem 0 0; }
+      .mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+      footer { padding: 2rem 0; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; font-size: 0.8rem; color: var(--muted); }
+      footer a { color: var(--accent); text-decoration: none; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap head-row">
+        <span class="mono head-title">ALTO HAMA CAFÉ · OKULIA KONDJO / DESIGN SYSTEM (φ = 1.618)</span>
+        <a href="/" class="back-btn">Voltar à Experiência 3D</a>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section>
+        <p class="eyebrow">Identidade Oficial Vetorizada &amp; Monte Hama</p>
+        <h1>Silhueta Oficial do Monte Hama e Variantes em SVG</h1>
+        <div class="swatches swatches--spaced">
+          <div class="swatch">
+            <div class="swatch-logo swatch-logo--paper">
+              <img src="/logos/logo-original.svg" alt="Emblema Original Alto Hama SVG" width="136" height="136" class="logo-emblem" />
+            </div>
+            <div class="swatch-meta">
+              <strong>Original Slate &amp; Porcelain (SVG)</strong>
+              <div class="mono swatch-code">#141918 / #FAF6EE / #E0A458</div>
+              <p class="swatch-desc">Inspirado na placa suspensa em ferro forjado da Maianga.</p>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-logo swatch-logo--dark">
+              <img src="/logos/logo-gold-couture.svg" alt="Variante Gold Couture Alto Hama SVG" width="136" height="136" class="logo-emblem" />
+            </div>
+            <div class="swatch-meta">
+              <strong>Gold Couture (Fundos Escuros)</strong>
+              <div class="mono swatch-code">#0E1212 / #E0A458 / #FAF6EE</div>
+              <p class="swatch-desc">Preloader arquitetónico, rodapé monumental e menu mobile.</p>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-logo swatch-logo--sand">
+              <img src="/logos/logo-monochrome-ink.svg" alt="Variante Monochrome Ink Alto Hama SVG" width="136" height="136" class="logo-emblem" />
+            </div>
+            <div class="swatch-meta">
+              <strong>Monochrome Ink (Fundos Claros)</strong>
+              <div class="mono swatch-code">#FAF6EE / #141817 / #0F7A78</div>
+              <p class="swatch-desc">Temas solares claros (Abacate &amp; Mel e Sumo Tropical Kwame).</p>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-logo swatch-logo--white">
+              <img src="/logos/logo-full-lockup.svg" alt="Lockup Completo Alto Hama Okulia Kondjo SVG" width="220" height="146" class="logo-lockup" />
+            </div>
+            <div class="swatch-meta">
+              <strong>Lockup Completo Okulia Kondjo</strong>
+              <div class="mono swatch-code">Monte Hama + Tipografia Editorial</div>
+              <p class="swatch-desc">Extraído diretamente da fachada e dos copos lata oficiais.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <p class="eyebrow">Paletas Reativas às 6 Bebidas 3D</p>
+        <h2>Do Copo Lata Reutilizável à Crosta Caramelizada</h2>
+        <div class="swatches">
+          <div class="swatch">
+            <div class="swatch-color swatch-sweet">Sweet Cream na Lata</div>
+            <div class="swatch-meta">
+              <strong>Ardósia Maianga &amp; Caramelo Escovado</strong>
+              <div class="mono swatch-code">#111615 / #E0A458 / #FAF5EC</div>
+              <p class="swatch-desc">Cold brew selado em copo lata reutilizável com cascata GLSL de sweet cream.</p>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-color swatch-brulle">Crosta Caramelizada</div>
+            <div class="swatch-meta">
+              <strong>Castanha Torrada &amp; Âmbar Maçaricado</strong>
+              <div class="mono swatch-code">#1B110B / #EA9A3E / #FBF4EA</div>
+              <p class="swatch-desc">Cappuccino sobre pires turquesa artesanal com crosta brûlée dourada.</p>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-color swatch-mocha">Iced Mocha Lata</div>
+            <div class="swatch-meta">
+              <strong>Veludo Esmeralda &amp; Bronze Cacau</strong>
+              <div class="mono swatch-code">#0C1E1B / #E29D52 / #F4FAF8</div>
+              <p class="swatch-desc">Camadas marmoreadas de cacau 70%, espresso frio e caramelo na lata.</p>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-color swatch-abacate">Abacate &amp; Mel Lata</div>
+            <div class="swatch-meta">
+              <strong>Linho Solar &amp; Verde Botânico</strong>
+              <div class="mono swatch-code">#ECE4D3 / #1D5B43 / #142019</div>
+              <p class="swatch-desc">Batido natural de abacate das terras altas e mel na lata transparente.</p>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-color swatch-vermelhos">Frutos Vermelhos</div>
+            <div class="swatch-meta">
+              <strong>Granada &amp; Coral Rosa</strong>
+              <div class="mono swatch-code">#230812 / #FF5C82 / #FFF2F6</div>
+              <p class="swatch-desc">Infusão gelada de frutos vermelhos, hibisco e lima fresca.</p>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-color swatch-tropical">Tropical Kwame</div>
+            <div class="swatch-meta">
+              <strong>Ouro Matinal &amp; Âmbar Tropical</strong>
+              <div class="mono swatch-code">#F2E2BC / #9C5600 / #211708</div>
+              <p class="swatch-desc">Ananás, manga e maracujá prensados na hora sem açúcar adicionado.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="wrap">
+      <span>Alto Hama Café · Okulia Kondjo · Maianga, Luanda (+244 923 613 880)</span>
+      <span>engineered by <a href="https://www.organicmidia.art/" target="_blank" rel="noopener noreferrer">Organic</a></span>
+    </footer>
+  </body>
+</html>

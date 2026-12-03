@@ -1,0 +1,185 @@
+/* ==========================================================================
+   Alto Hama Café ("Okulia Kondjo" — Maianga, Luanda)
+   Golden-Ratio (φ = 1.618) & 6-Signature Drink Atmospheric Tokens
+   Grounded in Alto Hama's Charcoal Slate Facade, Teal Ceramic & Caramel Crust
+   ========================================================================== */
+
+:root {
+  /* Exact Golden Ratio Typography Scale (φ = 1.618) */
+  --text-xs: clamp(0.75rem, 0.739rem + 0.05vw, 0.78rem);
+  --text-sm: clamp(0.875rem, 0.866rem + 0.04vw, 0.9rem);
+  --text-base: clamp(1rem, 0.989rem + 0.05vw, 1.03rem);
+  --text-lg: clamp(1.125rem, 1.097rem + 0.11vw, 1.2rem);
+  --text-xl: clamp(1.35rem, 1.25rem + 0.41vw, 1.618rem);
+  --text-2xl: clamp(1.8rem, 1.496rem + 1.25vw, 2.618rem);
+  --text-3xl: clamp(2.3rem, 1.707rem + 2.43vw, 3.897rem);
+  --text-monument: clamp(3.3rem, 1.343rem + 8.03vw, 8.568rem);
+
+  /* Fibonacci Spacing Scale */
+  --space-1: 0.5rem;
+  --space-2: 0.8125rem;
+  --space-3: 1.3125rem;
+  --space-4: 2.125rem;
+  --space-5: 3.4375rem;
+  --space-6: 5.5625rem;
+  --space-7: 9rem;
+
+  /* Golden Grid Proportions (61.8% / 38.2%) */
+  --phi-major: 1.618fr;
+  --phi-minor: 1fr;
+
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Sora', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --gutter: clamp(1.3125rem, 4vw, 3.4375rem);
+  --max-w: 1380px;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-pill: 999px;
+
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-tactile: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-med: 460ms;
+  --dur-flavor: 1150ms;
+
+  /* Flavor 1: SWEET CREAM NA LATA (Maianga Charcoal Slate & Brushed Caramel) */
+  --bg: #111615;
+  --bg-glow: #22302d;
+  --surface: #18201e;
+  --surface-raised: #212c29;
+  --ink: #faf5ec;
+  --ink-muted: #c8cfc9;
+  --accent: #e0a458;
+  --accent-ink: #111615;
+  --hairline: rgba(250, 245, 236, 0.14);
+  --hairline-strong: rgba(224, 164, 88, 0.46);
+  --monument-color: rgba(250, 245, 236, 0.095);
+
+  --paper-bg: #f8f3ea;
+  --paper-surface: #ece3d3;
+  --paper-ink: #141a19;
+  --paper-muted: #4a5552;
+  --paper-accent: #0d6967;
+  --paper-hairline: rgba(20, 26, 25, 0.13);
+}
+
+/* Flavor 2: CAPPUCCINO CROSTA CARAMELIZADA (Roasted Chestnut & Torch Amber) */
+[data-flavor='brulle'] {
+  --bg: #1b110b;
+  --bg-glow: #462612;
+  --surface: #261810;
+  --surface-raised: #332015;
+  --ink: #fbf4ea;
+  --ink-muted: #dbc5af;
+  --accent: #ea9a3e;
+  --accent-ink: #1b110b;
+  --hairline: rgba(251, 244, 234, 0.14);
+  --hairline-strong: rgba(234, 154, 62, 0.46);
+  --monument-color: rgba(251, 244, 234, 0.10);
+
+  --paper-bg: #faf3e8;
+  --paper-surface: #efe3d0;
+  --paper-ink: #1b110b;
+  --paper-muted: #5a4232;
+  --paper-accent: #9e5311;
+  --paper-hairline: rgba(27, 17, 11, 0.14);
+}
+
+/* Flavor 3: ICED MOCHA & CARAMELO LATA (Maianga Emerald Velvet & Cacao Bronze) */
+[data-flavor='mocha-lata'] {
+  --bg: #0c1e1b;
+  --bg-glow: #183d36;
+  --surface: #122925;
+  --surface-raised: #193631;
+  --ink: #f4faf8;
+  --ink-muted: #bdd2cc;
+  --accent: #e29d52;
+  --accent-ink: #0c1e1b;
+  --hairline: rgba(244, 250, 248, 0.15);
+  --hairline-strong: rgba(226, 157, 82, 0.46);
+  --monument-color: rgba(244, 250, 248, 0.095);
+
+  --paper-bg: #f5f7f5;
+  --paper-surface: #e4ebe7;
+  --paper-ink: #0f201d;
+  --paper-muted: #425954;
+  --paper-accent: #0d6967;
+  --paper-hairline: rgba(15, 32, 29, 0.14);
+}
+
+/* Flavor 4: GOSTOSA DE ABACATE & MEL LATA (Sunlit Linen & Botanical Avocado) */
+[data-flavor='abacate-lata'] {
+  --bg: #ece4d3;
+  --bg-glow: #fbf7ed;
+  --surface: #e1d7c2;
+  --surface-raised: #d5c8ae;
+  --ink: #142019;
+  --ink-muted: #44564b;
+  --accent: #1d5b43;
+  --accent-ink: #faf6ee;
+  --hairline: rgba(20, 32, 25, 0.15);
+  --hairline-strong: rgba(29, 91, 67, 0.42);
+  --monument-color: rgba(20, 32, 25, 0.08);
+
+  --paper-bg: #141d18;
+  --paper-surface: #1d2a23;
+  --paper-ink: #f5f2e9;
+  --paper-muted: #bfc9c1;
+  --paper-accent: #84c99c;
+  --paper-hairline: rgba(245, 242, 233, 0.14);
+}
+
+/* Flavor 5: FRUTOS VERMELHOS & LIMA (Velvet Berry Garnet & Rose Coral) */
+[data-flavor='frutos-vermelhos'] {
+  --bg: #230812;
+  --bg-glow: #541229;
+  --surface: #300c19;
+  --surface-raised: #401122;
+  --ink: #fff2f6;
+  --ink-muted: #e2bac6;
+  --accent: #ff5c82;
+  --accent-ink: #230812;
+  --hairline: rgba(255, 242, 246, 0.16);
+  --hairline-strong: rgba(255, 92, 130, 0.48);
+  --monument-color: rgba(255, 242, 246, 0.105);
+
+  --paper-bg: #fbf2f4;
+  --paper-surface: #f0dde2;
+  --paper-ink: #280a14;
+  --paper-muted: #663a47;
+  --paper-accent: #a3143b;
+  --paper-hairline: rgba(40, 10, 20, 0.14);
+}
+
+/* Flavor 6: SUMO TROPICAL KWAME (Huambo Morning Gold & Amber) */
+[data-flavor='tropical-kwame'] {
+  --bg: #f2e2bc;
+  --bg-glow: #fff8e6;
+  --surface: #e7d3a5;
+  --surface-raised: #dbc28b;
+  --ink: #211708;
+  --ink-muted: #5c4622;
+  --accent: #9c5600;
+  --accent-ink: #fff9ed;
+  --hairline: rgba(33, 23, 8, 0.15);
+  --hairline-strong: rgba(156, 86, 0, 0.45);
+  --monument-color: rgba(33, 23, 8, 0.085);
+
+  --paper-bg: #1d1508;
+  --paper-surface: #2a1f0c;
+  --paper-ink: #faf3e4;
+  --paper-muted: #d5c2a0;
+  --paper-accent: #f2b438;
+  --paper-hairline: rgba(250, 243, 228, 0.14);
+}
+
+[data-motion='reduced'] *,
+[data-motion='reduced'] *::before,
+[data-motion='reduced'] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}

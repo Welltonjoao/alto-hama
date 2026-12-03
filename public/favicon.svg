@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <circle cx="100" cy="100" r="95" fill="#131817" stroke="#D89B52" stroke-width="3.2"/>
+  <circle cx="100" cy="100" r="88" stroke="#19857E" stroke-opacity="0.45" stroke-width="1.2"/>
+  <g transform="translate(18, 42) scale(0.5125)">
+    <path fill="#FAF5EC" d="M 16 108 C 52 103, 88 87, 113 68 C 118 64, 121 56, 124 41 C 127 24, 132 14, 142 14 C 153 14, 164 27, 175 49 C 185 69, 194 82, 206 87 C 217 91, 228 89, 240 93 C 258 99, 279 106, 304 109 C 286 112, 267 109, 247 102 C 233 97, 223 95, 212 97 C 198 100, 182 103, 166 99 C 178 97, 189 93, 192 86 C 195 80, 186 68, 173 48 C 162 31, 152 22, 143 22 C 136 22, 132 30, 129 47 C 126 62, 124 70, 117 75 C 92 93, 56 106, 16 108 Z"/>
+  </g>
+  <text x="100" y="128" text-anchor="middle" fill="#FAF5EC" font-family="Georgia, 'Cormorant Garamond', serif" font-size="21" font-weight="600" letter-spacing="3.2">ALTO HAMA</text>
+  <text x="100" y="147" text-anchor="middle" fill="#D89B52" font-family="Georgia, 'Cormorant Garamond', serif" font-size="12.5" font-style="italic" letter-spacing="1.2">• Okulia Kondjo •</text>
+</svg>
